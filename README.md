@@ -16,6 +16,21 @@ and choose the file for your computer:
 
 The app isn't signed yet, so macOS and Windows warn you when you first open it.
 
+### Open the app on a Mac for the first time
+
+1. Open the `.dmg` file, and drag Mediaide to your **Applications** folder.
+1. Open Mediaide, and close the warning.
+1. Go to **System Settings > Privacy & Security**, scroll down to the message about Mediaide, and
+   click **Open Anyway**.
+1. Confirm that you want to open it.
+1. If macOS asks for access to your keychain, enter your Mac password, and click **Always Allow**.
+   Mediaide uses the keychain to encrypt your DeepSeek API key.
+
+### Open the app on Windows for the first time
+
+If Microsoft Defender SmartScreen shows a warning, click **More info**, and then click
+**Run anyway**.
+
 ## What you need
 
 - [Google Chrome](https://www.google.com/chrome/). The app opens its own Chrome window, where you
