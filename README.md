@@ -6,6 +6,9 @@ Mediaide is a desktop app for macOS and Windows that works on [Threads](https://
 writes and schedules posts when you ask it to. What it can do depends on the platform: see
 [Platforms](#platforms). By default, it asks you before it publishes anything.
 
+For an overview in English, German, or Russian, see the
+[Mediaide website](https://mediaide-website.vercel.app).
+
 ## Download
 
 [Download the latest version of Mediaide](https://github.com/rilexus/mediaide-releases/releases/latest),
