@@ -1,8 +1,10 @@
 # Mediaide
 
 Mediaide is a desktop app for macOS and Windows that works on [Threads](https://www.threads.com),
-Instagram, and LinkedIn for you. An AI assistant finds and likes posts, drafts replies, and writes
-and schedules posts when you ask it to. By default, it asks you before it publishes anything.
+[Instagram](https://www.instagram.com), [LinkedIn](https://www.linkedin.com), [X](https://x.com), and
+[Reddit](https://www.reddit.com) for you. An AI assistant finds and likes posts, drafts replies, and
+writes and schedules posts when you ask it to. What it can do depends on the platform: see
+[Platforms](#platforms). By default, it asks you before it publishes anything.
 
 ## Download
 
@@ -24,7 +26,7 @@ The app isn't signed yet, so macOS and Windows warn you when you first open it.
    click **Open Anyway**.
 1. Confirm that you want to open it.
 1. If macOS asks for access to your keychain, enter your Mac password, and click **Always Allow**.
-   Mediaide uses the keychain to encrypt your DeepSeek API key.
+   Mediaide uses the keychain to encrypt your API key.
 
 ### Open the app on Windows for the first time
 
@@ -44,23 +46,38 @@ Mediaide used to be called Threads. To upgrade:
 
 - [Google Chrome](https://www.google.com/chrome/). The app opens its own Chrome window, where you
   sign in to each platform once.
-- A DeepSeek API key, which you enter in **Settings**. The key is encrypted and stays on your
-  computer.
+- An API key for DeepSeek, Anthropic, OpenAI, or Google Gemini, or a server with an
+  OpenAI-compatible API, such as Ollama. Choose the provider and enter the key under
+  **Settings > AI model**. The key is encrypted and stays on your computer.
 
 ## Features
 
-### Threads, Instagram, and LinkedIn
+### Platforms
 
-- On Threads, the assistant can find posts, like and reply to them, and publish posts and threads.
-- On Instagram, the assistant can search, read posts and profiles, like posts, and publish posts
-  with 1 to 10 JPEG or PNG images.
-- On LinkedIn, the assistant can like posts and publish text posts.
-- To sign in, ask the assistant to open the platform, and then sign in in its Chrome window.
+| Action | Threads | Instagram | LinkedIn | X | Reddit |
+| --- | --- | --- | --- | --- | --- |
+| Search | Yes | Yes | Yes | Yes | Yes |
+| Read profiles | Yes | Yes | Yes | No | No |
+| Like posts | Yes | Yes | Yes | Yes | Yes, as upvotes |
+| Reply to posts | Yes | Yes, as comments | Yes, as comments | Yes | No |
+| Publish posts | Yes | Yes, with at least one image | Yes | Yes | Yes, in a community |
+| Publish threads of several posts | Yes | No | No | No | No |
+| Schedule posts | Yes | Yes | Yes | No | No |
+
+- A post can have up to 10 images, or up to 4 on X. Instagram takes JPEG and PNG images.
+- On Reddit, the assistant can't post yet in communities that require a flair.
+- Sign in to each platform you use in the app's Chrome window. For Threads, Instagram, and LinkedIn,
+  you can ask the assistant to open the platform first.
+
+### Images
+
+Keep images for your posts in the **Media** section, or attach them to a message, and ask the
+assistant to post them.
 
 ### Scheduled posts and recurring tasks
 
-- Ask the assistant to publish a Threads post or thread, or an Instagram post, later, such as
-  "tomorrow at 9". You approve the post and the time first.
+- Ask the assistant to publish a post on Threads, Instagram, or LinkedIn, or a thread on Threads,
+  later, such as "tomorrow at 9". You approve the post and the time first.
 - Ask for regular work, such as "every morning, find five new posts about a topic and draft
   replies". Nothing is published until you allow it.
 - Review the drafts from recurring tasks in the **Pending** view, one at a time or all at once.
