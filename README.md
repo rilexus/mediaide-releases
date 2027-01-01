@@ -65,14 +65,17 @@ Mediaide used to be called Threads. To upgrade:
 | Schedule posts | Yes | Yes | Yes | No | No |
 
 - A post can have up to 10 images, or up to 4 on X. Instagram takes JPEG and PNG images.
+- A LinkedIn post can have one video instead of images. The other platforms take only images so far.
 - On Reddit, the assistant can't post yet in communities that require a flair.
 - Sign in to each platform you use in the app's Chrome window. For Threads, Instagram, and LinkedIn,
   you can ask the assistant to open the platform first.
 
-### Images
+### Images and videos
 
-Keep images for your posts in the **Media** section, or attach them to a message, and ask the
-assistant to post them.
+- Keep images for your posts in the **Media** section, or attach them to a message, and ask the
+  assistant to post them.
+- To post a video on LinkedIn, add it in the **Media** section first. It can be an MP4, MOV, WebM, or
+  MKV file of up to 5 GB.
 
 ### Scheduled posts and recurring tasks
 
